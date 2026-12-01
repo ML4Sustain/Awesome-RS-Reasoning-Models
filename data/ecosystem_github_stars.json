@@ -2,10 +2,10 @@
   "stars": {
     "https://github.com/1e12Leon/RemoteAgent": 28,
     "https://github.com/1e12Leon/RemoteReasoner": 18,
-    "https://github.com/1e12Leon/RemoteSAM": 256,
+    "https://github.com/1e12Leon/RemoteSAM": 257,
     "https://github.com/1e12Leon/RemoteZero": 1,
     "https://github.com/Chen-Yang-Liu/Text2Earth": 194,
-    "https://github.com/ChenDelong1999/RemoteCLIP": 608,
+    "https://github.com/ChenDelong1999/RemoteCLIP": 609,
     "https://github.com/ChloeeGrace/LLaMA-Unidetector": 16,
     "https://github.com/CV-ShuchangLyu/ME-RSRG": 7,
     "https://github.com/Geo-R1/geo-r1": 17,
@@ -25,7 +25,7 @@
     "https://github.com/REO-VLM-anonymous/REO-VLM": 10,
     "https://github.com/Shihao-Cheng/GeoMMAgent": 57,
     "https://github.com/Takerdat23/TerraBench": 6,
-    "https://github.com/TianHuiLab/Falcon": 387,
+    "https://github.com/TianHuiLab/Falcon": 388,
     "https://github.com/VisionXLab/GeoGround": 96,
     "https://github.com/VoyagerXvoyagerx/InstructSAM": 117,
     "https://github.com/ZhanYang-nwpu/SkyEyeGPT": 140,
@@ -37,7 +37,7 @@
     "https://github.com/earth-insights/SegEarth-R2": 74,
     "https://github.com/earth-insights/ZoomEarth": 57,
     "https://github.com/ermongroup/TEOChat": 156,
-    "https://github.com/floatingstarZ/OpenRSD": 44,
+    "https://github.com/floatingstarZ/OpenRSD": 45,
     "https://github.com/hexiao0275/CALNet-Dronevehicle": 71,
     "https://github.com/hexiao0275/LCMA_RGBT": 2,
     "https://github.com/hexiao0275/S2ADet": 50,
@@ -58,9 +58,9 @@
     "https://github.com/minglangL/RSThinker": 39,
     "https://github.com/mustansarfiaz/GeoVLM-R1-Toolkit": 35,
     "https://github.com/om-ai-lab/RS5M": 325,
-    "https://github.com/opendatalab/Earth-Agent": 238,
+    "https://github.com/opendatalab/Earth-Agent": 239,
     "https://github.com/ryan6073/GeoVista": 10,
-    "https://github.com/shuyansy/Earth-Observation-VLMs": 150,
+    "https://github.com/shuyansy/Earth-Observation-VLMs": 148,
     "https://github.com/shuyansy/EarthMind": 138,
     "https://github.com/wivizhang/EarthGPT": 161,
     "https://github.com/wivizhang/earthmarker": 46,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-11-30"
+  "fetched_at": "2026-12-01"
 }
