@@ -35,7 +35,7 @@
     "https://github.com/earth-insights/EarthAgent": 13,
     "https://github.com/earth-insights/SegEarth-R1": 159,
     "https://github.com/earth-insights/SegEarth-R2": 74,
-    "https://github.com/earth-insights/ZoomEarth": 57,
+    "https://github.com/earth-insights/ZoomEarth": 58,
     "https://github.com/ermongroup/TEOChat": 156,
     "https://github.com/floatingstarZ/OpenRSD": 45,
     "https://github.com/hexiao0275/CALNet-Dronevehicle": 71,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-01"
+  "fetched_at": "2026-12-03"
 }
