@@ -15,7 +15,7 @@
     "https://github.com/Junjue-Wang/EarthVL": 48,
     "https://github.com/Lavender105/RSGPT": 149,
     "https://github.com/Luo-Z13/SkySenseGPT": 149,
-    "https://github.com/MiliLab/GeoLLaVA-8K": 60,
+    "https://github.com/MiliLab/GeoLLaVA-8K": 61,
     "https://github.com/MiliLab/GeoZero": 27,
     "https://github.com/MiliLab/UHR-Micro": 4,
     "https://github.com/MiliLab/UniGeoSeg": 46,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-04"
+  "fetched_at": "2026-12-05"
 }
