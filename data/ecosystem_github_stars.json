@@ -5,13 +5,13 @@
     "https://github.com/1e12Leon/RemoteSAM": 257,
     "https://github.com/1e12Leon/RemoteZero": 1,
     "https://github.com/Chen-Yang-Liu/Text2Earth": 195,
-    "https://github.com/ChenDelong1999/RemoteCLIP": 609,
+    "https://github.com/ChenDelong1999/RemoteCLIP": 610,
     "https://github.com/ChloeeGrace/LLaMA-Unidetector": 16,
     "https://github.com/CV-ShuchangLyu/ME-RSRG": 7,
     "https://github.com/Geo-R1/geo-r1": 17,
     "https://github.com/GeoX-Lab/Asking_like_Socrates": 27,
     "https://github.com/GeoX-Lab/RS-HyRe-R1": 1,
-    "https://github.com/IntelliSensing/GeoChrono": 12,
+    "https://github.com/IntelliSensing/GeoChrono": 13,
     "https://github.com/Junjue-Wang/EarthVL": 48,
     "https://github.com/Lavender105/RSGPT": 149,
     "https://github.com/Luo-Z13/SkySenseGPT": 149,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-07"
+  "fetched_at": "2026-12-08"
 }
