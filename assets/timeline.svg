@@ -73,9 +73,9 @@
 <text x="1256.7" y="233.0" text-anchor="start" fill="#55d6be" font-size="10.5">149 stars</text>
 <circle cx="1298.4" cy="245.0" r="7.0" fill="#55d6be" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
 <text x="1313.4" y="249.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">Delta-LLaVA</text>
-<circle cx="1519.9" cy="215.0" r="10.0" fill="#55d6be" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
-<text x="1501.9" y="219.0" text-anchor="end" fill="#f4fbfc" font-size="12.5" font-weight="650">GeoChrono</text>
-<text x="1501.9" y="233.0" text-anchor="end" fill="#55d6be" font-size="10.5">13 stars</text>
+<circle cx="1519.9" cy="215.0" r="10.1" fill="#55d6be" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
+<text x="1501.8" y="219.0" text-anchor="end" fill="#f4fbfc" font-size="12.5" font-weight="650">GeoChrono</text>
+<text x="1501.8" y="233.0" text-anchor="end" fill="#55d6be" font-size="10.5">14 stars</text>
 <circle cx="503.0" cy="405.0" r="10.2" fill="#f6bd60" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
 <text x="521.2" y="409.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">TinyRS-R1</text>
 <text x="521.2" y="423.0" text-anchor="start" fill="#f6bd60" font-size="10.5">16 stars</text>
@@ -127,7 +127,7 @@
 <text x="967.7" y="663.0" text-anchor="start" fill="#e78ac3" font-size="10.5">13 stars</text>
 <circle cx="1165.9" cy="645.0" r="14.6" fill="#e78ac3" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
 <text x="1188.5" y="649.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">OpenEarthAgent</text>
-<text x="1188.5" y="663.0" text-anchor="start" fill="#e78ac3" font-size="10.5">145 stars</text>
+<text x="1188.5" y="663.0" text-anchor="start" fill="#e78ac3" font-size="10.5">146 stars</text>
 <circle cx="1286.3" cy="645.0" r="12.2" fill="#e78ac3" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
 <text x="1306.4" y="649.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">GeoMMAgent</text>
 <text x="1306.4" y="663.0" text-anchor="start" fill="#e78ac3" font-size="10.5">57 stars</text>
