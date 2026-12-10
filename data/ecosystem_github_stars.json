@@ -36,7 +36,7 @@
     "https://github.com/earth-insights/SegEarth-R1": 159,
     "https://github.com/earth-insights/SegEarth-R2": 74,
     "https://github.com/earth-insights/ZoomEarth": 59,
-    "https://github.com/ermongroup/TEOChat": 156,
+    "https://github.com/ermongroup/TEOChat": 158,
     "https://github.com/floatingstarZ/OpenRSD": 45,
     "https://github.com/hexiao0275/CALNet-Dronevehicle": 71,
     "https://github.com/hexiao0275/LCMA_RGBT": 2,
@@ -51,18 +51,18 @@
     "https://github.com/like413/RSVG-ZeroOV": 31,
     "https://github.com/lizzy8587/CastDet": 85,
     "https://github.com/lyhnsn/GLOTS": 17,
-    "https://github.com/mbzuai-oryx/OpenEarthAgent": 146,
+    "https://github.com/mbzuai-oryx/OpenEarthAgent": 147,
     "https://github.com/mbzuai-oryx/geochat": 743,
     "https://github.com/microsoft/satclip": 384,
     "https://github.com/minglangL/GeoSolver": 4,
     "https://github.com/minglangL/RSThinker": 39,
     "https://github.com/mustansarfiaz/GeoVLM-R1-Toolkit": 35,
     "https://github.com/om-ai-lab/RS5M": 325,
-    "https://github.com/opendatalab/Earth-Agent": 240,
+    "https://github.com/opendatalab/Earth-Agent": 242,
     "https://github.com/ryan6073/GeoVista": 10,
     "https://github.com/shuyansy/Earth-Observation-VLMs": 149,
     "https://github.com/shuyansy/EarthMind": 138,
-    "https://github.com/wivizhang/EarthGPT": 161,
+    "https://github.com/wivizhang/EarthGPT": 162,
     "https://github.com/wivizhang/earthmarker": 46,
     "https://github.com/xuliu-cyber/RSUniVLM": 50,
     "https://github.com/yida12345/FTransUNet": 1,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-09"
+  "fetched_at": "2026-12-10"
 }
