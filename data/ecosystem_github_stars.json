@@ -5,7 +5,7 @@
     "https://github.com/1e12Leon/RemoteSAM": 257,
     "https://github.com/1e12Leon/RemoteZero": 1,
     "https://github.com/Chen-Yang-Liu/Text2Earth": 195,
-    "https://github.com/ChenDelong1999/RemoteCLIP": 611,
+    "https://github.com/ChenDelong1999/RemoteCLIP": 612,
     "https://github.com/ChloeeGrace/LLaMA-Unidetector": 16,
     "https://github.com/CV-ShuchangLyu/ME-RSRG": 7,
     "https://github.com/Geo-R1/geo-r1": 17,
@@ -43,7 +43,7 @@
     "https://github.com/hexiao0275/S2ADet": 50,
     "https://github.com/jaychempan/ETS": 59,
     "https://github.com/jaychempan/EarthSynth": 62,
-    "https://github.com/jaychempan/LAE-DINO": 303,
+    "https://github.com/jaychempan/LAE-DINO": 304,
     "https://github.com/jaychempan/PriorCLIP": 31,
     "https://github.com/jaychempan/SWAN-pytorch": 37,
     "https://github.com/jaychempan/pir-clip": 30,
@@ -51,7 +51,7 @@
     "https://github.com/like413/RSVG-ZeroOV": 31,
     "https://github.com/lizzy8587/CastDet": 85,
     "https://github.com/lyhnsn/GLOTS": 17,
-    "https://github.com/mbzuai-oryx/OpenEarthAgent": 147,
+    "https://github.com/mbzuai-oryx/OpenEarthAgent": 148,
     "https://github.com/mbzuai-oryx/geochat": 743,
     "https://github.com/microsoft/satclip": 384,
     "https://github.com/minglangL/GeoSolver": 4,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-16"
+  "fetched_at": "2026-12-17"
 }
