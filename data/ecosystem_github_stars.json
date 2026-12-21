@@ -4,8 +4,8 @@
     "https://github.com/1e12Leon/RemoteReasoner": 18,
     "https://github.com/1e12Leon/RemoteSAM": 257,
     "https://github.com/1e12Leon/RemoteZero": 1,
-    "https://github.com/Chen-Yang-Liu/Text2Earth": 195,
-    "https://github.com/ChenDelong1999/RemoteCLIP": 611,
+    "https://github.com/Chen-Yang-Liu/Text2Earth": 194,
+    "https://github.com/ChenDelong1999/RemoteCLIP": 610,
     "https://github.com/ChloeeGrace/LLaMA-Unidetector": 16,
     "https://github.com/CV-ShuchangLyu/ME-RSRG": 7,
     "https://github.com/Geo-R1/geo-r1": 17,
@@ -40,7 +40,7 @@
     "https://github.com/floatingstarZ/OpenRSD": 45,
     "https://github.com/hexiao0275/CALNet-Dronevehicle": 71,
     "https://github.com/hexiao0275/LCMA_RGBT": 2,
-    "https://github.com/hexiao0275/S2ADet": 50,
+    "https://github.com/hexiao0275/S2ADet": 51,
     "https://github.com/jaychempan/ETS": 59,
     "https://github.com/jaychempan/EarthSynth": 62,
     "https://github.com/jaychempan/LAE-DINO": 304,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-20"
+  "fetched_at": "2026-12-21"
 }
