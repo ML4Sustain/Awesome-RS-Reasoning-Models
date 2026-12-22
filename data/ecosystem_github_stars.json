@@ -4,8 +4,8 @@
     "https://github.com/1e12Leon/RemoteReasoner": 18,
     "https://github.com/1e12Leon/RemoteSAM": 257,
     "https://github.com/1e12Leon/RemoteZero": 1,
-    "https://github.com/Chen-Yang-Liu/Text2Earth": 194,
-    "https://github.com/ChenDelong1999/RemoteCLIP": 610,
+    "https://github.com/Chen-Yang-Liu/Text2Earth": 195,
+    "https://github.com/ChenDelong1999/RemoteCLIP": 611,
     "https://github.com/ChloeeGrace/LLaMA-Unidetector": 16,
     "https://github.com/CV-ShuchangLyu/ME-RSRG": 7,
     "https://github.com/Geo-R1/geo-r1": 17,
@@ -21,7 +21,7 @@
     "https://github.com/MiliLab/UniGeoSeg": 46,
     "https://github.com/MitsuiChen14/DGTRS": 34,
     "https://github.com/NJU-LHRS/LHRS-Bot": 194,
-    "https://github.com/Norman-Ou/GeoPix": 77,
+    "https://github.com/Norman-Ou/GeoPix": 78,
     "https://github.com/REO-VLM-anonymous/REO-VLM": 10,
     "https://github.com/Shihao-Cheng/GeoMMAgent": 57,
     "https://github.com/Takerdat23/TerraBench": 6,
@@ -43,7 +43,7 @@
     "https://github.com/hexiao0275/S2ADet": 51,
     "https://github.com/jaychempan/ETS": 59,
     "https://github.com/jaychempan/EarthSynth": 62,
-    "https://github.com/jaychempan/LAE-DINO": 304,
+    "https://github.com/jaychempan/LAE-DINO": 306,
     "https://github.com/jaychempan/PriorCLIP": 31,
     "https://github.com/jaychempan/SWAN-pytorch": 37,
     "https://github.com/jaychempan/pir-clip": 30,
@@ -58,7 +58,7 @@
     "https://github.com/minglangL/RSThinker": 39,
     "https://github.com/mustansarfiaz/GeoVLM-R1-Toolkit": 35,
     "https://github.com/om-ai-lab/RS5M": 325,
-    "https://github.com/opendatalab/Earth-Agent": 242,
+    "https://github.com/opendatalab/Earth-Agent": 243,
     "https://github.com/ryan6073/GeoVista": 10,
     "https://github.com/shuyansy/Earth-Observation-VLMs": 149,
     "https://github.com/shuyansy/EarthMind": 138,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-21"
+  "fetched_at": "2026-12-22"
 }
