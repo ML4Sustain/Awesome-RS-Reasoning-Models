@@ -2,9 +2,9 @@
   "stars": {
     "https://github.com/1e12Leon/RemoteAgent": 28,
     "https://github.com/1e12Leon/RemoteReasoner": 18,
-    "https://github.com/1e12Leon/RemoteSAM": 257,
+    "https://github.com/1e12Leon/RemoteSAM": 258,
     "https://github.com/1e12Leon/RemoteZero": 1,
-    "https://github.com/Chen-Yang-Liu/Text2Earth": 195,
+    "https://github.com/Chen-Yang-Liu/Text2Earth": 194,
     "https://github.com/ChenDelong1999/RemoteCLIP": 611,
     "https://github.com/ChloeeGrace/LLaMA-Unidetector": 16,
     "https://github.com/CV-ShuchangLyu/ME-RSRG": 7,
@@ -38,7 +38,7 @@
     "https://github.com/earth-insights/ZoomEarth": 60,
     "https://github.com/ermongroup/TEOChat": 158,
     "https://github.com/floatingstarZ/OpenRSD": 45,
-    "https://github.com/hexiao0275/CALNet-Dronevehicle": 71,
+    "https://github.com/hexiao0275/CALNet-Dronevehicle": 72,
     "https://github.com/hexiao0275/LCMA_RGBT": 2,
     "https://github.com/hexiao0275/S2ADet": 51,
     "https://github.com/jaychempan/ETS": 59,
@@ -58,7 +58,7 @@
     "https://github.com/minglangL/RSThinker": 39,
     "https://github.com/mustansarfiaz/GeoVLM-R1-Toolkit": 35,
     "https://github.com/om-ai-lab/RS5M": 325,
-    "https://github.com/opendatalab/Earth-Agent": 243,
+    "https://github.com/opendatalab/Earth-Agent": 244,
     "https://github.com/ryan6073/GeoVista": 10,
     "https://github.com/shuyansy/Earth-Observation-VLMs": 149,
     "https://github.com/shuyansy/EarthMind": 138,
@@ -68,7 +68,7 @@
     "https://github.com/yida12345/FTransUNet": 1,
     "https://github.com/yangyifremad/FUSAR-KLIP": 35,
     "https://github.com/Luo-Z13/SkySense-Chat": 154,
-    "https://github.com/VisionXLab/CastDet": 87,
+    "https://github.com/VisionXLab/CastDet": 88,
     "https://github.com/jaychempan/SWAN": 37,
     "https://github.com/mbzuai-oryx/GeoChat": 760,
     "https://github.com/nanocm/GeoEyes": 18,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-23"
+  "fetched_at": "2026-12-24"
 }
