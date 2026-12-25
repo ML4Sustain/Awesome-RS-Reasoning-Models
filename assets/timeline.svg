@@ -65,9 +65,9 @@
 <circle cx="1025.5" cy="215.0" r="12.7" fill="#55d6be" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
 <text x="1046.2" y="219.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">SegEarth-R2</text>
 <text x="1046.2" y="233.0" text-anchor="start" fill="#55d6be" font-size="10.5">74 stars</text>
-<circle cx="1058.3" cy="245.0" r="11.8" fill="#55d6be" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
+<circle cx="1058.3" cy="245.0" r="11.9" fill="#55d6be" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
 <text x="1078.1" y="249.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">EarthVL</text>
-<text x="1078.1" y="263.0" text-anchor="start" fill="#55d6be" font-size="10.5">48 stars</text>
+<text x="1078.1" y="263.0" text-anchor="start" fill="#55d6be" font-size="10.5">49 stars</text>
 <circle cx="1234.0" cy="215.0" r="14.7" fill="#55d6be" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
 <text x="1256.7" y="219.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">TerraScope</text>
 <text x="1256.7" y="233.0" text-anchor="start" fill="#55d6be" font-size="10.5">149 stars</text>
@@ -129,14 +129,14 @@
 <text x="1188.6" y="649.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">OpenEarthAgent</text>
 <text x="1188.6" y="663.0" text-anchor="start" fill="#e78ac3" font-size="10.5">148 stars</text>
 <circle cx="1286.3" cy="645.0" r="12.2" fill="#e78ac3" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
-<text x="1306.4" y="649.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">GeoMMAgent</text>
-<text x="1306.4" y="663.0" text-anchor="start" fill="#e78ac3" font-size="10.5">57 stars</text>
+<text x="1306.5" y="649.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">GeoMMAgent</text>
+<text x="1306.5" y="663.0" text-anchor="start" fill="#e78ac3" font-size="10.5">58 stars</text>
 <circle cx="1362.9" cy="675.0" r="9.2" fill="#e78ac3" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
 <text x="1380.1" y="679.0" text-anchor="start" fill="#f4fbfc" font-size="12.5" font-weight="650">MAP-Agent</text>
 <text x="1380.1" y="693.0" text-anchor="start" fill="#e78ac3" font-size="10.5">5 stars</text>
-<circle cx="1433.9" cy="705.0" r="9.3" fill="#e78ac3" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
-<text x="1416.6" y="709.0" text-anchor="end" fill="#f4fbfc" font-size="12.5" font-weight="650">TerraAgent</text>
-<text x="1416.6" y="723.0" text-anchor="end" fill="#e78ac3" font-size="10.5">6 stars</text>
+<circle cx="1433.9" cy="705.0" r="9.5" fill="#e78ac3" stroke="#071a2d" stroke-width="3" filter="url(#shadow)"/>
+<text x="1416.5" y="709.0" text-anchor="end" fill="#f4fbfc" font-size="12.5" font-weight="650">TerraAgent</text>
+<text x="1416.5" y="723.0" text-anchor="end" fill="#e78ac3" font-size="10.5">7 stars</text>
 <g transform="translate(54 751)" font-size="12">
 <circle cx="5" cy="0" r="5" fill="#d6eef2"/><text x="17" y="4" fill="#b8dce3">public paper</text>
 <circle cx="126" cy="0" r="10" fill="#d6eef2"/><text x="144" y="4" fill="#b8dce3">node size = repository stars snapshot</text>

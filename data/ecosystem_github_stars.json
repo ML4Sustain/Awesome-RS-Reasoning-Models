@@ -6,13 +6,13 @@
     "https://github.com/1e12Leon/RemoteZero": 1,
     "https://github.com/Chen-Yang-Liu/Text2Earth": 194,
     "https://github.com/ChenDelong1999/RemoteCLIP": 611,
-    "https://github.com/ChloeeGrace/LLaMA-Unidetector": 16,
+    "https://github.com/ChloeeGrace/LLaMA-Unidetector": 17,
     "https://github.com/CV-ShuchangLyu/ME-RSRG": 7,
     "https://github.com/Geo-R1/geo-r1": 17,
     "https://github.com/GeoX-Lab/Asking_like_Socrates": 27,
     "https://github.com/GeoX-Lab/RS-HyRe-R1": 1,
     "https://github.com/IntelliSensing/GeoChrono": 14,
-    "https://github.com/Junjue-Wang/EarthVL": 48,
+    "https://github.com/Junjue-Wang/EarthVL": 49,
     "https://github.com/Lavender105/RSGPT": 148,
     "https://github.com/Luo-Z13/SkySenseGPT": 149,
     "https://github.com/MiliLab/GeoLLaVA-8K": 61,
@@ -23,8 +23,8 @@
     "https://github.com/NJU-LHRS/LHRS-Bot": 194,
     "https://github.com/Norman-Ou/GeoPix": 78,
     "https://github.com/REO-VLM-anonymous/REO-VLM": 10,
-    "https://github.com/Shihao-Cheng/GeoMMAgent": 57,
-    "https://github.com/Takerdat23/TerraBench": 6,
+    "https://github.com/Shihao-Cheng/GeoMMAgent": 58,
+    "https://github.com/Takerdat23/TerraBench": 7,
     "https://github.com/TianHuiLab/Falcon": 390,
     "https://github.com/VisionXLab/GeoGround": 96,
     "https://github.com/VoyagerXvoyagerx/InstructSAM": 117,
@@ -35,7 +35,7 @@
     "https://github.com/earth-insights/EarthAgent": 13,
     "https://github.com/earth-insights/SegEarth-R1": 159,
     "https://github.com/earth-insights/SegEarth-R2": 74,
-    "https://github.com/earth-insights/ZoomEarth": 60,
+    "https://github.com/earth-insights/ZoomEarth": 61,
     "https://github.com/ermongroup/TEOChat": 158,
     "https://github.com/floatingstarZ/OpenRSD": 45,
     "https://github.com/hexiao0275/CALNet-Dronevehicle": 72,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-24"
+  "fetched_at": "2026-12-25"
 }
