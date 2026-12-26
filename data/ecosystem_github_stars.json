@@ -58,7 +58,7 @@
     "https://github.com/minglangL/RSThinker": 39,
     "https://github.com/mustansarfiaz/GeoVLM-R1-Toolkit": 35,
     "https://github.com/om-ai-lab/RS5M": 325,
-    "https://github.com/opendatalab/Earth-Agent": 244,
+    "https://github.com/opendatalab/Earth-Agent": 245,
     "https://github.com/ryan6073/GeoVista": 10,
     "https://github.com/shuyansy/Earth-Observation-VLMs": 149,
     "https://github.com/shuyansy/EarthMind": 138,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-25"
+  "fetched_at": "2026-12-26"
 }
