@@ -25,7 +25,7 @@
     "https://github.com/REO-VLM-anonymous/REO-VLM": 10,
     "https://github.com/Shihao-Cheng/GeoMMAgent": 58,
     "https://github.com/Takerdat23/TerraBench": 7,
-    "https://github.com/TianHuiLab/Falcon": 390,
+    "https://github.com/TianHuiLab/Falcon": 391,
     "https://github.com/VisionXLab/GeoGround": 96,
     "https://github.com/VoyagerXvoyagerx/InstructSAM": 117,
     "https://github.com/ZhanYang-nwpu/SkyEyeGPT": 140,
@@ -68,7 +68,7 @@
     "https://github.com/yida12345/FTransUNet": 1,
     "https://github.com/yangyifremad/FUSAR-KLIP": 35,
     "https://github.com/Luo-Z13/SkySense-Chat": 155,
-    "https://github.com/VisionXLab/CastDet": 88,
+    "https://github.com/VisionXLab/CastDet": 89,
     "https://github.com/jaychempan/SWAN": 37,
     "https://github.com/mbzuai-oryx/GeoChat": 761,
     "https://github.com/nanocm/GeoEyes": 18,
@@ -149,5 +149,5 @@
     "https://github.com/nanocm/GeoEyes": "https://github.com/nanocm/GeoEyes",
     "https://github.com/wivizhang/EarthMarker": "https://github.com/wivizhang/EarthMarker"
   },
-  "fetched_at": "2026-12-29"
+  "fetched_at": "2026-12-30"
 }
